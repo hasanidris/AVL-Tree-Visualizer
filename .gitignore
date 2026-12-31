@@ -1,0 +1,33 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+[Bb]uild/
+*.vcxproj.user
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# C++ compiler and linker artifacts
+*.obj
+*.o
+*.exe
+*.out
+*.pdb
+*.ilk
+*.dSYM/
+*.a
+*.lib
+*.dll
+*.so
+/avl_visualizer
+/avl_tests
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
